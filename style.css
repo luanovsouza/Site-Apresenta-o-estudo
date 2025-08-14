@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #264653;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+header{
+    background-color: #101e24;
+
+    margin-top: 0px;
+    margin-bottom: 10px;
+    padding: 5px;
+    color: whitesmoke;
+    
+}
+
+.cabecalho{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+}
+
+
+.foto-minha{
+    width: 300px;
+    height: 300px;
+
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px black;
+    
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div.descricao{
+    background-color: #7c3c2c;
+    color: aliceblue;
+
+    width: 700px;
+    padding: 20px;
+
+    border-radius: 10px;
+
+    margin: auto;
+    margin-top: 25px;
+}
